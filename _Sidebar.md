@@ -13,8 +13,8 @@ macOS\
 [Syntax](./CX-basics-syntax)\
 [Runtime](./CX-basics-runtime)\
 [Native Functions](./CX-basics-native-functions)\
-[Running CX](./CX-running-cx)\
-[REPL](./CX-repl)
+[Running CX](./CX-basics-running-cx)\
+[REPL](./CX-basics-repl)
 ***
 **Native - Packages**\
 [time](./CX-time)\
