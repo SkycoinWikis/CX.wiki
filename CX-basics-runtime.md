@@ -1,4 +1,4 @@
-![CX](../../Wiki/blob/master/headers/cx.png?raw=true)
+![CX](../../Images/blob/master/headers/cx.png?raw=true)
 [**HOME**](./) » [**CX BASICS**](./CX-basics) » **RUNTIME**
 
 # Runtime
