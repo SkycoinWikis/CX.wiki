@@ -26,8 +26,6 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 <a id="cx-basics"> <img  src="../../Images/blob/master/banners/cx-basics.png?raw=true" alt="CX-Basics"> </a>
 * [CX Basics](./cx-basics)
 * [CX Documentation & Book](https://www.skycoin.net/cx/)
-* [CX Packages](./CX-Packages) *-> Change location ?*
-
 
 <a id="native-packages"> <img  src="../../Images/blob/master/banners/native-packages.png?raw=true" alt="Native - Packages"> </a>
 
