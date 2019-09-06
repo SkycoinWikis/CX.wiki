@@ -44,7 +44,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 |[CXO](../../CXO/wiki)|Immutable Objects System|<a href="https://www.skycoin.com/cxo/"> <img src="https://cdn.freebiesupply.com/logos/thumbs/1x/skycoin-logo.png" width="50"></a>|<a href="https://t.me/SkycoinCXO"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/512px-Telegram_2019_Logo.svg.png" width="30"></a>|<a href="http://github.com/Skycoin/CXO"> <img src="https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fimage.flaticon.com%2Ficons%2Fpng%2F512%2F25%2F25231.png&f=1" width="30"></a>|
 |[CXFX](../../CXFX/wiki)|3D Graphics/Gaming Engine|| [Telegram](https://t.me/SkyCXFX)|[Github](https://github.com/skycoin/cxfx)|[Twitter](https://twitter.com/skycoincxfx)
 |CXM|Math||[Telegram](https://t.me/CXLibraries)|[Github](https://github.com/ReewassSquared/CXM)|
-|[CXSL](./cxsl)|General Utilities||[Telegram](https://t.me/CXLibraries)|[Github](https://github.com/ReewassSquared/CXSL)|
+|[CXSL](../../CXSL/wiki)|General Utilities||[Telegram](https://t.me/CXLibraries)|[Github](https://github.com/ReewassSquared/CXSL)|
 |SkyML|Machine Learning||
 |dmsg|Distributed messaging system|
 |[CXChains](https://github.com/4rchim3d3s/cx/wiki/CX-chains)|Blockchain Apps|
