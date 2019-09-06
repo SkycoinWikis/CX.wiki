@@ -30,7 +30,7 @@ CXM\
 [CXSL](../../CXSL/wiki)\
 SkyML\
 dmsg\
-[CXChains](../../CX-Chains)\
+[CXChains](../../CXChains/wiki)\
 PumpCX
 ***
 **Programming Tools**\
