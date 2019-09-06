@@ -1,5 +1,5 @@
 ![CX](../../Images/blob/master/headers/cx.png?raw=true)
-**HOME** » [**CX**](./) » **GETTING STARTED** » **INSTALLATION WINDOWS10**
+[**HOME**](../../SkycoinProject/wiki) » [**CX**](./) » **GETTING STARTED** » **INSTALLATION WINDOWS10**
 
 # Windows 10 Installation
 You have got two options to install CX on Windows.
