@@ -27,10 +27,10 @@ gl\
 [CXO](../../CXO/wiki)\
 [CXFX](../../CXFX/wiki)\
 CXM\
-[CXSL](./CXSL)\
+[CXSL](../../CXSL/wiki)\
 SkyML\
 dmsg\
-[CXChains](./CX-chains)\
+[CXChains](../../CX-Chains)\
 PumpCX
 ***
 **Programming Tools**\
