@@ -47,7 +47,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 |[CXSL](../../CXSL/wiki)|General Utilities||[Telegram](https://t.me/CXLibraries)|[Github](https://github.com/ReewassSquared/CXSL)|
 |SkyML|Machine Learning||
 |dmsg|Distributed messaging system|
-|[CXChains](https://github.com/4rchim3d3s/cx/wiki/CX-chains)|Blockchain Apps|
+|[CXChains](../../CXChains/wiki)|Blockchain Apps|
 |PumpCX|User Interface|||[Github](https://github.com/asahi3g/pumpcx)|
 
 <a id="programming-tools"> <img  src="../../Images/blob/master/banners/programming-tools.png?raw=true" alt="Programming Tools"> </a>
