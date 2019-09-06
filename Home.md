@@ -20,8 +20,8 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 
 
 * [Windows 10](./Installation-Windows10)
-* [macOS](./Installation-macOS)
-* [Linux](./Installation-Linux)
+* macOS
+* Linux
 
 <a id="cx-basics"> <img  src="../../Images/blob/master/banners/cx-basics.png?raw=true" alt="CX-Basics"> </a>
 * [CX Basics](./cx-basics)
