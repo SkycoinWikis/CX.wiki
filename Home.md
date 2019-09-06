@@ -1,0 +1,103 @@
+![cx logo](../../Images/blob/master/headers/cx.png?raw=true)
+[**HOME**](../../SkycoinProject/wiki) » **CX**
+
+# Welcome to the CX wiki!
+Here you find a collection of all the knowledge you need to start with CX.\
+If you have further questions, you are always welcomed on [Telegram](https://t.me/Skycoin_CX]) and [Reddit](https://reddit.com/r/CX_Language).
+
+[Roadmap for the Development of CX](./Roadmap)
+
+## Table of Contents
+* [Getting Started](#getting-started)
+* [CX-Basics](#cx-basics)
+* [Native-Packages](#native-packages)
+* [CX-Libraries](#cx-libraries)
+* [Programming Tools](#programming-tools)
+* [Tutorials](#tutorials)
+* [Open-Source-Projects](#open-source-projects)
+
+<a id="getting-started"> <img  src="../../Images/blob/master/banners/getting-started.png?raw=true" alt="Getting Started"> </a>
+
+
+* [Windows 10](./Installation-Windows10)
+* [macOS](./Installation-macOS)
+* [Linux](./Installation-Linux)
+
+<a id="cx-basics"> <img  src="../../Images/blob/master/banners/cx-basics.png?raw=true" alt="CX-Basics"> </a>
+* [CX Basics](./cx-basics)
+* [CX Documentation & Book](https://www.skycoin.net/cx/)
+* [CX Packages](./CX-Packages) *-> Change location ?*
+
+
+<a id="native-packages"> <img  src="../../Images/blob/master/banners/native-packages.png?raw=true" alt="Native - Packages"> </a>
+
+|Package|Purpose|more Info|
+|:--|:--|:--|
+|[time](./CX-time)|time measuring & code pausing||
+|[os](./CX-os)|operating system||
+|gl|graphics|[opengl.org](https://www.opengl.org/resources/libraries/)|
+|[glfw](./CX-glfw)|windows handling|[glfw.org](https://www.glfw.org/)|
+|[gltext](./CX-gltext)|font rendering|[github.com/go-gl/gltext](https://github.com/go-gl/gltext)
+
+<a id="cx-libraries"> <img  src="../../Images/blob/master/banners/cx-libraries.png?raw=true" alt="CX-Libraries"> </a>
+
+|Library|Purpose|Website|Telegram|Github|More|
+|:--|:--|:--:|:--:|:--:|:--:|
+|[CXO](../../CXO/wiki)|Immutable Objects System|<a href="https://www.skycoin.com/cxo/"> <img src="https://cdn.freebiesupply.com/logos/thumbs/1x/skycoin-logo.png" width="50"></a>|<a href="https://t.me/SkycoinCXO"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/512px-Telegram_2019_Logo.svg.png" width="30"></a>|<a href="http://github.com/Skycoin/CXO"> <img src="https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fimage.flaticon.com%2Ficons%2Fpng%2F512%2F25%2F25231.png&f=1" width="30"></a>|
+|[CXFX](../../CXFX/wiki)|3D Graphics/Gaming Engine|| [Telegram](https://t.me/SkyCXFX)|[Github](https://github.com/skycoin/cxfx)|[Twitter](https://twitter.com/skycoincxfx)
+|CXM|Math||[Telegram](https://t.me/CXLibraries)|[Github](https://github.com/ReewassSquared/CXM)|
+|[CXSL](./cxsl)|General Utilities||[Telegram](https://t.me/CXLibraries)|[Github](https://github.com/ReewassSquared/CXSL)|
+|SkyML|Machine Learning||
+|dmsg|Distributed messaging system|
+|[CXChains](https://github.com/4rchim3d3s/cx/wiki/CX-chains)|Blockchain Apps|
+|PumpCX|User Interface|||[Github](https://github.com/asahi3g/pumpcx)|
+
+<a id="programming-tools"> <img  src="../../Images/blob/master/banners/programming-tools.png?raw=true" alt="Programming Tools"> </a>
+
+||Name|OS|Description|
+|:--:|:--|--|--|
+|<a href="./PT-Visual-Studio-Code"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Visual_Studio_Code_1.18_icon.svg/1200px-Visual_Studio_Code_1.18_icon.svg.png" width="30"></a>|[Visual Studio Code](./PT-Visual-Studio-Code) |Windows / macOS / Linux|
+||Vim|Windows / macOS / Linux|
+||Emacs|Windows / macOS / Linux|
+||Sublime Text|Windows / macOS / Linux|
+||GoLand|Windows / macOS / Linux|
+||ATOM|Windows / macOS / Linux|
+
+<a id="tutorials"> <img  src="../../Images/blob/master/banners/tutorials.png?raw=true" alt="Tutorials"> </a>
+
+### General Programming
+#### Youtube
+* [Intro to Skycoin's CX for complete beginners: 1 [VOD]](https://www.youtube.com/watch?v=9V0T8axf4FQ)
+* [A closer look at "Hello, world!" in CX](https://www.youtube.com/watch?v=6KdEIpD3RgU)
+### App-Design
+### Game-Design
+
+<a id="open-source-projects"> <img  src="../../Images/blob/master/banners/open-source-projects.png?raw=true" alt="Open Source Projects"> </a>
+
+### Apps
+### Games
+|Name|Description|...|
+|:--|:--|:--|
+|[Slot-Machine](https://github.com/galah4d/casino-cx)|
+|[CrappyBall](https://github.com/atang152/crappyBall-cx)|Flappy-Bird Clone|
+|[Pac Man CX](https://github.com/skycoin/cx-games/tree/master/Pac-Man-CX-by-Galah4d)|Pacman 2D Clone|
+|[Pacman 3D](https://github.com/galah4d/pacman-3d)|Pacman 3D Clone
+|[Snake by Lunier](https://github.com/skycoin/cx-games/tree/master/Snake-by-Lunier)|Snake Clone|
+|[SynthCat Brick Breaker](https://github.com/skycoin/cx-games/tree/master/SynthCat-Brick-Breaker-by-RedCurse)
+|[Whacky Stack](https://github.com/skycoin/cx-games/tree/master/Whacky-Stack)|Tetris Clone|
+|[Ridge Blaster](https://github.com/skycoin/cx-games/tree/master/ridge-blaster)|Dig-N-Rig Clone|
+|[Space Invaders](https://github.com/taekwondouglas/space-invaders)|Space Invaders Clone|using CX-Chains|
+|[CX Asteroids](https://github.com/0pcom/cx-asteroids)|Asteroids Clone|Documentation in wiki|
+### Others
+* [Interface Template](https://github.com/4rchim3d3s/cx-template)
+
+
+<a id="social-networks"> <img  src="../../Images/blob/master/banners/social-networks.png?raw=true" alt="Social Networks"> </a>
+
+Here are all available groups for the cx programming language
+### Telegram
+* [CX:Blockchain Programming Language](https://t.me/skycoin_cx)
+* [CX-Labs](https://t.me/CXLabs)
+* [Code Bootcamp](https://t.me/SkyfleetAcademy)
+### Reddit
+* [CX_Language](https://www.reddit.com/r/CX_Language/)
