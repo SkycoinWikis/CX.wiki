@@ -1,4 +1,4 @@
-[**HOME**](../../SkycoinProject/wiki) » [**CX**](./)
+[**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**CX**](./)
 ***
 
 [**Roadmap**](./Roadmap)\
