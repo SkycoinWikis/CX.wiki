@@ -2,7 +2,7 @@
 ***
 
 [**Roadmap**](./Roadmap)\
-**Changelog**
+[**Changelog**](https://github.com/skycoin/cx/blob/master/CHANGELOG.md)
 ***
 **Getting Started**\
 [Windows 10](./Installation-Windows10)\
