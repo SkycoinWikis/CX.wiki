@@ -24,13 +24,15 @@ gl\
 [gltext](./CX-gltext)
 ***
 **CX - Libraries**\
-[CXO](../../CXO/wiki)\
 [CXFX](../../CXFX/wiki)\
 [CXSL](../../CXSL/wiki)\
 [SkyML](../../SkyML/wiki)\
-dmsg\
 [CXChains](../../CXChains/wiki)\
 PumpCX
+***
+**Use with CX**
+[CXO](../../CXO/wiki)\
+dmsg\
 ***
 **Programming Tools**\
 [VS Code](./PT-Visual-Studio-Code)\
