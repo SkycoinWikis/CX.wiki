@@ -12,7 +12,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 * [CX-Basics](#cx-basics)
 * [Native-Packages](#native-packages)
 * [CX-Libraries](#cx-libraries)
-' [CX compatible Products](#cx-compatible-products)
+* [CX compatible Products](#cx-compatible-products)
 * [Programming Tools](#programming-tools)
 * [Tutorials](#tutorials)
 * [Open-Source-Projects](#open-source-projects)
