@@ -4,7 +4,7 @@
 [**Roadmap**](./Roadmap)\
 [**Changelog**](https://github.com/skycoin/cx/blob/master/CHANGELOG.md)
 ***
-**Getting Started**\
+**Get Started**\
 [Windows 10](./Installation-Windows10)\
 macOS\
 *nix
