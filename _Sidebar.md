@@ -30,7 +30,7 @@ gl\
 [CXChains](../../CXChains/wiki)\
 PumpCX
 ***
-**Use with CX**\
+**CX Compatible Products**\
 [CXO](../../CXO/wiki)\
 dmsg
 ***
