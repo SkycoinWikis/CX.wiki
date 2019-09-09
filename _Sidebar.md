@@ -26,7 +26,6 @@ gl\
 **CX - Libraries**\
 [CXO](../../CXO/wiki)\
 [CXFX](../../CXFX/wiki)\
-CXM\
 [CXSL](../../CXSL/wiki)\
 SkyML\
 dmsg\
