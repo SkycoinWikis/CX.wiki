@@ -30,9 +30,9 @@ gl\
 [CXChains](../../CXChains/wiki)\
 PumpCX
 ***
-**Use with CX**
+**Use with CX**\
 [CXO](../../CXO/wiki)\
-dmsg\
+dmsg
 ***
 **Programming Tools**\
 [VS Code](./PT-Visual-Studio-Code)\
