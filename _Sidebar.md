@@ -27,7 +27,7 @@ gl\
 [CXO](../../CXO/wiki)\
 [CXFX](../../CXFX/wiki)\
 [CXSL](../../CXSL/wiki)\
-SkyML\
+[SkyML](../../SkyML/wiki)\
 dmsg\
 [CXChains](../../CXChains/wiki)\
 PumpCX
