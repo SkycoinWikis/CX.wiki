@@ -1,5 +1,5 @@
 ![cx logo](../../Images/blob/master/headers/cx.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » **CX**
+[**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » **CX**
 
 # Welcome to the CX wiki!
 Here you find a collection of all the knowledge you need to start with CX.\
