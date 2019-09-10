@@ -6,7 +6,7 @@ To use the time-Functions you first have to import it:
 ```go 
 import "os" 
 ```
-## Table of Contents
+### Table of Contents
 * [os.GetWorkingDirectory](#osgetworkingdirectory)
 * [os.Open](#osopen)
 * [os.Close](#osclose)
