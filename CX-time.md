@@ -6,7 +6,7 @@ To use the time-Functions you first have to import it:
 ```go 
 import "time" 
 ```
-## Table of Contents
+### Table of Contents
 * [time.Sleep](#timesleep)
 * [time.UnixMilli](#timeunixmilli)
 * [time.UnixNano](#timeunixnano)
