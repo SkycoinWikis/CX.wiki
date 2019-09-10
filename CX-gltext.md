@@ -6,7 +6,7 @@ To use the gltext-Functions you first have to import it:
 ```go 
 import "gltext" 
 ```
-## Table of Contents
+### Table of Contents
 * [gltext.LoadTrueType](#gltextloadtruetype)
 * [gltext.GlyphBounds](#gltextglyphbounds)
 * [gltext.GlyphMetrics](#gltextglyphmetrics)
