@@ -16,8 +16,7 @@ import "gltext"
 * [gltext.Printf](#gltextprintf)
 * [gltext.Texture](#gltexttexture)
 
-## functions
-### gltext.LoadTrueType
+## gltext.LoadTrueType
 This Function saves your font settings. You then can access your settings by the **font_setting_identifier** *string* you have given to the function.
 ```go
 gltext.LoadTrueType(font_setting_identifier str,font_file_directory str,scaleToPixelHeight i32,low i32,high i32,direction i32)()
@@ -47,7 +46,7 @@ gltext.RightToLeft
 gltext.TopToBottom
 ```
 
-### gltext.GlyphBounds
+## gltext.GlyphBounds
 Returns the width and height of the biggest rune of the given, loaded font setting
 ```go
 gltext.GlyphBounds(font_setting_identifier str)(width i32, height i32)
@@ -67,7 +66,7 @@ width, height = gltext.GlyphBounds(font_setting_identifier)
 ```
 </details>
 
-### gltext.GlyphMetrics
+## gltext.GlyphMetrics
 Returns the width and height of the given glyph texture
 ```go
 gltext.GlyphMetrics(font_setting_identifier str, glyph_texture i32)(width i32, height i32)
@@ -88,7 +87,7 @@ width, height = gltext.Metrics(font_setting_identifier, glyph_texture)
 ```
 </details>
 
-### gltext.GlyphInfo
+## gltext.GlyphInfo
 Returns all possible infos of the given glyph_texture
 ```go
 gltext.GlyphInfo(font_setting_identifier str, glyph_texture i32)(x i32,y i32, width i32, height i32, advanced_size i32)
@@ -112,7 +111,7 @@ x, y, width, height, advanced_size = gltext.Metrics(font_setting_identifier, str
 ```
 </details>
 
-### gltext.Metrics
+## gltext.Metrics
 Returns the width and the height of the given string
 ```go
 gltext.Metrics(font_setting_identifier str, string_to_analyze str) (width i32, height i32)
@@ -133,7 +132,7 @@ width, height = gltext.Metrics(font_setting_identifier, string_to_analyze)
 ```
 </details>
 
-### gltext.NextGlyph
+## gltext.NextGlyph
 Returns all infos of the indexed char-glyph of the given string
 ```go
 gltext.NextGlyph(font_setting_identifier str, string_to_analyze str, index i32) 
@@ -161,7 +160,7 @@ glyph_texture, width_in_bytes, x, y, width, height, advanced_size = gltext.NextG
 ```
 </details>
 
-### gltext.Printf
+## gltext.Printf
 Prints the given string on the absolute pixel position of the screen
 ```go
 gltext.Printf(font_setting_identifier str, x_position f32, y_position f32, string_to_print str)
@@ -182,7 +181,7 @@ gltext.Printf(font_setting_identifier , x_position, y_position, string_to_print)
 ```
 </details>
 
-### gltext.Texture
+## gltext.Texture
 Returns the number/index of the loaded font
 ```go
 gltext.Texture(font_setting_identifier str)(number_of_loaded_font i32)
