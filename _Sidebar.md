@@ -9,7 +9,7 @@
 macOS\
 *nix
 ***
-**CX - Basics**\
+**Basics**\
 [Syntax](./CX-basics-syntax)\
 [Runtime](./CX-basics-runtime)\
 [Native Functions](./CX-basics-native-functions)\
