@@ -6,6 +6,8 @@ To use the glfw-Functions you first have to import it:
 ```go 
 import "glfw" 
 ```
+[Source Code](https://github.com/skycoin/cx/blob/develop/cx/op_glfw.go)
+
 If you can't find any documentation on your problem have a look at the official [glfw.org-documentation](https://www.glfw.org/documentation.html)
 ## Table of Contents
 * [glfw.CreateWindow](#glfwcreatewindow)
