@@ -6,6 +6,8 @@ To use the time-Functions you first have to import it:
 ```go 
 import "os" 
 ```
+[Source Code](https://github.com/skycoin/cx/blob/develop/cx/op_os.go)
+
 ### Table of Contents
 * [os.GetWorkingDirectory](#osgetworkingdirectory)
 * [os.Open](#osopen)
