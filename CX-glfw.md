@@ -10,32 +10,34 @@ import "glfw"
 
 If you can't find any documentation on your problem have a look at the official [glfw.org-documentation](https://www.glfw.org/documentation.html)
 ## Table of Contents
+* [glfw.Init](#glfwinit)
+* [glfw.WindowHint](#glfwwindowhint)
 * [glfw.CreateWindow](#glfwcreatewindow)
-* glfw.GetCursorPos
+* [glfw.MakeContextCurrent](#glfwmakecontextcurrent)
+* [glfw.ShouldClose](#glfwshouldclose)
+* [glfw.SetShouldClose](#glfwsetshouldclose)
+
+> TODO
+* glwf.PollEvents
+* glfw.SwapBuffers
 * glfw.GetFramebufferSize
-* glfw.GetTime
-* glfw.GetKey
-* glfw.GetKeyCallback
-* glfw.GetWindowName
 * glfw.GetWindowPos
 * glfw.GetWindowSize
-* glfw.Fullscreen
-* [glfw.Init](#glfwinit)
-* [glfw.MakeContextCurrent](#glfwmakecontextcurrent)
-* glwf.PollEvents
+* glfw.SwapInterval
+* glfw.SetKeyCallback
+* glfw.SetKeyCallbackEx
+* glfw.GetTime
+* glfw.SetMouseButtonCallback
+* glfw.SetMouseButtonCallbackEx
 * glfw.SetCursorPosCallback
 * glfw.SetFramebufferSizeCallback
-* glfw.SetInputMode
-* glfw.SetKeyCallback
-* glfw.SetMouseButtonCallback
-* [glfw.SetShouldClose](#glfwsetshouldclose)
-* glfw.SetWindowPos
 * glfw.SetWindowPosCallback
 * glfw.SetWindowSizeCallback
-* [glfw.ShouldClose](#glfwshouldclose)
-* glfw.SwapBuffers
-* glfw.SwapInterval
-* [glfw.WindowHint](#glfwwindowhint)
+* glfw.GetCursorPos
+* glfw.SetInputMode
+* glfw.SetWindowPos
+* glfw.GetKey
+* glfw.Fullscreen
 
 ## Functions
 ### glfw.Init
@@ -44,7 +46,7 @@ Initializes the glfw-library
 glfw.Init()
 ```
 ```go
-example -> see glfw.CreateWindow
+Example -> see glfw.CreateWindow
 ```
 ### glfw.WindowHint
 A function to save all setups for the next call of the function glfw.CreateWindow
@@ -52,7 +54,7 @@ A function to save all setups for the next call of the function glfw.CreateWindo
 glfw.WindowHint(hint i32, value i32)
 ```
 ```go
-example -> see glfw.CreateWindow
+Example -> see glfw.CreateWindow
 ```
 #### hints i32:
 
@@ -62,6 +64,9 @@ see the [glfw.org-documentation](https://www.glfw.org/docs/latest/window_guide.h
 ```go
 glfw.CreateWindow(window_identifier str, window_width i32, window_height i32, window_caption str)
 ```
+<details>
+<summary>Example</summary>
+
 ```go
 //glfw.Init, glfw.WindowHint, glfw.CreateWindow (,glfw.MakeContextCurrent)
 ////inputs
@@ -78,11 +83,14 @@ glfw.WindowHint(glfw.ContextVersionMinor, 1)
 glfw.CreateWindow(window_identifier, window_width, window_height, window_caption)
 glfw.MakeContextCurrent(window_identifier)
 ```
+</details>
+
 ### glfw.MakeContextCurrent
 Activates the given window
 ```go
 glfw.MakeContextCurrent(window_identifier str)
 ```
+
 ```go
 example -> see glfw.CreateWindow
 ```
@@ -91,6 +99,9 @@ Returns if the given window should be closed
 ```go
 glfw.ShouldClose(window_identifier str)(should_close bool)
 ```
+<details>
+<summary>Example</summary>
+
 ```go
 //glfw.ShouldClose
 ////input
@@ -107,11 +118,16 @@ for bool.not(glfw.ShouldClose(window_identifier str)){
     //do something
 }
 ```
+</details>
+
 ### glfw.SetShouldClose
 Sets the ShouldClose of the given window to the given bool value
 ```go
 glfw.SetShouldClose(window_identifier str, should_close bool)
 ```
+<details>
+<summary>Example</summary>
+
 ```go
 //glfw.SetShouldClose
 ////input
@@ -120,8 +136,10 @@ var should_close bool = true
 ////function call
 glfw.SetShouldClose(window_identifier, should_close)
 ```
+</details>
 
-## Constants -> add them to the functions where they are needed
+> TODO: put constants into the functions where they are used
+## Constants
 * .False
 * .True
 * .Press
