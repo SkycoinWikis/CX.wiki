@@ -34,7 +34,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 |:--|:--|:--|
 |[time](./CX-time)|time measuring & code pausing||
 |[os](./CX-os)|operating system||
-|gl|graphics|[opengl.org](https://www.opengl.org/resources/libraries/)|
+|[gl](./CX-gl)|graphics|[opengl.org](https://www.opengl.org/resources/libraries/)|
 |[glfw](./CX-glfw)|windows handling|[glfw.org](https://www.glfw.org/)|
 |[gltext](./CX-gltext)|font rendering|[github.com/go-gl/gltext](https://github.com/go-gl/gltext)
 
