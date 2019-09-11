@@ -42,7 +42,7 @@ import "gl"
 * gl.Scalef
 * gl.TexCoord2d
 * gl.TexCoord2f
-< gl 1.0
+> gl 1.0
 * gl.CullFace
 * gl.Hint
 * gl.Scissor
