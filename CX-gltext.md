@@ -6,6 +6,8 @@ To use the gltext-Functions you first have to import it:
 ```go 
 import "gltext" 
 ```
+[Source Code](https://github.com/skycoin/cx/blob/develop/cx/op_gltext.go)
+
 ### Table of Contents
 * [gltext.LoadTrueType](#gltextloadtruetype)
 * [gltext.GlyphBounds](#gltextglyphbounds)
