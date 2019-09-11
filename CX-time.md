@@ -6,6 +6,8 @@ To use the time-Functions you first have to import it:
 ```go 
 import "time" 
 ```
+[Github Source](https://github.com/skycoin/cx/blob/develop/cx/op_time.go)
+
 ### Table of Contents
 * [time.Sleep](#timesleep)
 * [time.UnixMilli](#timeunixmilli)
