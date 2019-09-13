@@ -92,6 +92,8 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 |[Ridge Blaster](https://github.com/skycoin/cx-games/tree/master/ridge-blaster)|Dig-N-Rig Clone|
 |[Space Invaders](https://github.com/taekwondouglas/space-invaders)|Space Invaders Clone|using CX-Chains|
 |[CX Asteroids](https://github.com/0pcom/cx-asteroids)|Asteroids Clone|Documentation in wiki|
+|[Skylight](https://github.com/asahi3g/skylight)|Goldeneye Clone|uses CXFX|
+
 ### Others
 * [Interface Template](https://github.com/4rchim3d3s/cx-template)
 
