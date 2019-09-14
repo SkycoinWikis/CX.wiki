@@ -26,7 +26,7 @@ macOS\
 **CX - Libraries**\
 [CXFX](../../CXFX/wiki)\
 [CXSL](../../CXSL/wiki)\
-[SkyML](../../SkyML/wiki)\
+SkyML
 [CXChains](../../CXChains/wiki)\
 PumpCX
 ***
