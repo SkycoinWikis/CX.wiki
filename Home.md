@@ -9,7 +9,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 
 ## Table of Contents
 * [Getting Started](#getting-started)
-* [CX-Basics](#cx-basics)
+* [Basics](#basics)
 * [Native-Packages](#native-packages)
 * [CX-Libraries](#cx-libraries)
 * [CX compatible Products](#cx-compatible-products)
@@ -24,7 +24,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 * macOS
 * Linux
 
-<a id="cx-basics"> <img  src="../../Images/blob/master/banners/cx-basics.png?raw=true" alt="CX-Basics"> </a>
+<a id="basics"> <img  src="../../Images/blob/master/banners/basics.png?raw=true" alt="Basics"> </a>
 * [CX Basics](./cx-basics)
 * [CX Documentation & Book](https://www.skycoin.net/cx/)
 
