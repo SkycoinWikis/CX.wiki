@@ -32,7 +32,7 @@ PumpCX
 ***
 **CX Compatible Products**\
 [CXO](../../CXO/wiki)\
-dmsg
+[dmsg](../../dmsg/wiki)
 ***
 **Programming Tools**\
 [VS Code](./PT-Visual-Studio-Code)\
