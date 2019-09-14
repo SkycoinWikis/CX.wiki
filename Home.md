@@ -11,7 +11,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 * [Getting Started](#getting-started)
 * [Basics](#basics)
 * [Native-Packages](#native-packages)
-* [CX-Libraries](#cx-libraries)
+* [Libraries](#libraries)
 * [CX compatible Products](#cx-compatible-products)
 * [Programming Tools](#programming-tools)
 * [Tutorials](#tutorials)
@@ -38,7 +38,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 |[glfw](./CX-glfw)|windows handling|[glfw.org](https://www.glfw.org/)|
 |[gltext](./CX-gltext)|font rendering|[github.com/go-gl/gltext](https://github.com/go-gl/gltext)
 
-<a id="cx-libraries"> <img  src="../../Images/blob/master/banners/cx-libraries.png?raw=true" alt="CX-Libraries"> </a>
+<a id="libraries"> <img  src="../../Images/blob/master/banners/libraries.png?raw=true" alt="Libraries"> </a>
 
 |Library|Purpose|Website|Telegram|Github|More|
 |:--|:--|:--:|:--:|:--:|:--:|
