@@ -44,7 +44,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 |:--|:--|:--:|:--:|:--:|:--:|
 |[CXFX](../../CXFX/wiki)|3D Graphics/Gaming Engine|| [Telegram](https://t.me/SkyCXFX)|[Github](https://github.com/skycoin/cxfx)|[Twitter](https://twitter.com/skycoincxfx)
 |[CXSL](../../CXSL/wiki)|General Utilities||[Telegram](https://t.me/CXLibraries)|[Github](https://github.com/ReewassSquared/CXSL)|
-|[SkyML](../../SkyML/wiki)|Math & Machine Learning||[Telegram](https://t.me/CXLibraries)||
+|SkyML|Math & Machine Learning||[Telegram](https://t.me/CXLibraries)||
 |[CXChains](../../CXChains/wiki)|Blockchain Apps|
 |PumpCX|User Interface|||[Github](https://github.com/asahi3g/pumpcx)|
 
