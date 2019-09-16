@@ -34,6 +34,10 @@ In the next steps you get to know how to setup Emacs for writing CX code.
 
 To run your code directly from emacs you have to setup the Terminal depending on your operating system.
 
+* [Windows](#windows)
+* [Linux](#linux) TODO
+* [macOS](#macOS) TODO
+
 ### Windows
 
 1. Open the init file with by pressing <kbd>Ctrl</kbd> + <kbd>x</kbd>, then <kbd>Ctrl</kbd> + <kbd>f</kbd> and typing `~/.emacs.d/init.el` and pressing <kbd>Enter</kbd>
