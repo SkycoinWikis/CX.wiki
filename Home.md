@@ -62,7 +62,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 |:--:|:--|--|--|
 |<a href="./PT-Visual-Studio-Code"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Visual_Studio_Code_1.18_icon.svg/1200px-Visual_Studio_Code_1.18_icon.svg.png" width="30"></a>|[Visual Studio Code](./PT-Visual-Studio-Code) |Windows / macOS / Linux|
 ||Vim|Windows / macOS / Linux|
-||Emacs|Windows / macOS / Linux|
+|<a href="./PT-Emacs"> <img src="https://lists.gnu.org/archive/html/emacs-devel/2015-10/pngR9b4lzUy39.png" width="30"></a>|[Emacs](./PT-Emacs)|Windows / macOS / Linux|
 ||Sublime Text|Windows / macOS / Linux|
 ||GoLand|Windows / macOS / Linux|
 ||ATOM|Windows / macOS / Linux|
