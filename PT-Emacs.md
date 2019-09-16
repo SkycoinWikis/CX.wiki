@@ -5,6 +5,8 @@
 The most important thing in writing code is to easy identify the keywords of the language.
 In the next steps you get to know how to setup Emacs for writing CX code.
 
+ATM we will use a golang mode to recognize .cx files, but hopefully we will see a cx-mode in the future.
+
 ## Setup keyword highlighting
 
 1. Download the latest version of emacs from https://www.gnu.org/software/emacs/
