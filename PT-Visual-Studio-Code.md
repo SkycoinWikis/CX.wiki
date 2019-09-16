@@ -1,5 +1,5 @@
 ![CX](../../Images/blob/master/headers/cx.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**CX**](./) » **GETTING STARTED** » **VS CODE**
+[**HOME**](../../SkycoinProject/wiki) » [**CX**](./) » **PROGRAMMING TOOLS** » **VS CODE**
 
 # Setup Visual Studio Code for CX
 The most important thing in writing code is to easy identify the keywords of the language.
