@@ -17,7 +17,7 @@ In the next steps you get to know how to setup VS Code for writing CX code.
 5. Select **Go**
 
 6. Now the keywords known from Go will be highlighted in every **.cx file** 
-   <img src="https://raw.githubusercontent.com/4rchim3d3s/cx/develop/documentation/images/VS_Code.jpg"         width="900">
+   <img src="../../CX/master/Tutorials/Programming%20Tools/VS_Code_Highlighting.jpg"         width="900">
 
 ## Setup Terminal
 To run your code directly from VS Code you have to setup the Terminal depending on your operating system
