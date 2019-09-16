@@ -37,7 +37,7 @@ PumpCX
 **Programming Tools**\
 [VS Code](./PT-Visual-Studio-Code)\
 Vim\
-Emacs\
+[Emacs](./PT-Emacs)\
 Sublime Text\
 GoLand\
 ATOM
