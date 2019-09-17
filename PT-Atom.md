@@ -10,7 +10,7 @@ In the next steps you get to know how to setup Atom for writing CX code.
 1. Download the latest version of Atom from https://atom.io/
 
 2. Move to ~/.atom and open config.cson\
-   *For Windows: C:\Users\Username\.atom*
+   *For Windows: `C:\Users\Username\.atom`*
 
 3. add the following lines:
 
