@@ -36,7 +36,7 @@ To run your code directly from VS Code you have to setup the Terminal depending 
 
    Move to the direction where your **hello-world.cx** is and type in **cx hello-world.cx**
    or just drag and drop your file into the terminal after typing in **cx** followed by a **Space**
-   <img src="https://raw.githubusercontent.com/SkycoinWikis/CX/master/Tutorials/Programming%20Tools/VS_Code_Hello-World.jpg"         width="900">
+   <img src="https://raw.githubusercontent.com/SkycoinWikis/CX/master/Tutorials/Windows/Hello-World.jpg"         width="900">
 
 ### macOS
 **TODO**
