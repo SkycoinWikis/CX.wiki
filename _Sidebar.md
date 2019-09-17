@@ -40,7 +40,7 @@ Vim\
 [Emacs](./PT-Emacs)\
 Sublime Text\
 GoLand\
-ATOM
+[ATOM](./PT-Atom)
 ***
 **Tutorials**
 ***
