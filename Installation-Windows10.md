@@ -15,7 +15,7 @@ You have got two options to install CX on Windows.
     Press <kbd>WIN</kbd> + <kbd>R</kbd>, type in **C:\Windows\System32\systempropertiesadvanced.exe** and hit <kbd>ENTER</kbd>\
     Search for *Path* in 'User variables for User', select it and press Edit.\
     Make a new environment variable with the path, depending on your destination folder. Here *D:\Programs\CX*
-    <img src="https://raw.githubusercontent.com/SkycoinWikis/CX/master/Tutorials/Programming%20Tools/VS_Code_Highlighting.jpg"         width="900">
+    <img src="https://raw.githubusercontent.com/SkycoinWikis/CX/master/Tutorials/Windows/Environment%20Variables.jpg"         width="900">
 
 4. Check your installation like [described here](#check-installation)
 
