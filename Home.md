@@ -65,7 +65,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 |<a href="./PT-Emacs"> <img src="https://lists.gnu.org/archive/html/emacs-devel/2015-10/pngR9b4lzUy39.png" width="30"></a>|[Emacs](./PT-Emacs)|Windows / macOS / Linux|
 ||Sublime Text|Windows / macOS / Linux|
 ||GoLand|Windows / macOS / Linux|
-||ATOM|Windows / macOS / Linux|
+|<a href="./PT-Atom"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Atom_editor_logo.svg/1118px-Atom_editor_logo.svg.png" width="30"></a>|[ATOM](./PT-Atom)|Windows / macOS / Linux|
 
 <a id="tutorials"> <img  src="../../Images/blob/master/banners/tutorials.png?raw=true" alt="Tutorials"> </a>
 
