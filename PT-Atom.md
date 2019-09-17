@@ -14,7 +14,7 @@ In the next steps you get to know how to setup Atom for writing CX code.
 
 3. add the following lines:
 
-```go
+```cson
 core:
       customFileTypes:
         "source.go": [
