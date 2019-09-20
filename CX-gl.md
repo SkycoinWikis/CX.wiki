@@ -8,6 +8,8 @@ import "gl"
 ```
 [Source Code](https://github.com/skycoin/cx/blob/develop/cx/op_opengl.go)
 
+Until the documentation on this page is finished please refer to the [official opengl documentation](https://www.khronos.org/registry/OpenGL-Refpages/gl4/)
+
 ### Table of Contents
 
 > TODO
