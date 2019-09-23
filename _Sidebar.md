@@ -6,7 +6,7 @@
 ***
 **Get Started**\
 [Windows 10](./Installation-Windows10)\
-macOS\
+[macOS](.Installation-macOS)\
 *nix
 ***
 **Basics**\
