@@ -9,7 +9,7 @@ To install cx on macOS the best way is to use Homebrew.
 
 1. Make sure you have got Homebrew package manager. If you haven't visit [Homebrew's website](https://brew.sh/) for installation instructions.
 
-2. Press <kbd>&#8984;</kbd> + <kbd>Space</kbd> and type in **Terminal** to start Terminal.
+2. Press <kbd>&#8984;</kbd> + <kbd>Space</kbd> and type in `Terminal` to start Terminal.
 
 3. type in the following lines:
 
