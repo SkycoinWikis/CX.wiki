@@ -47,3 +47,7 @@ make test-full
 ## Hello, World!
 
 > TODO
+
+## Next Step
+
+The next step should be to search for a tool/development environment that fits you to code as easy as possible. Have a look into [Programming Tools](./#programming-tools) to find and setup your favorite Code Editor.
