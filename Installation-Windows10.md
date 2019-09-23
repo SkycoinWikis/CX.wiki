@@ -77,7 +77,7 @@ You have got two options to install CX on Windows.
    ```CX version X.X.X``` 
    (the X depends on the version you installed)
 
-## Hello World!
+## Hello, World!
 
 To check our Installation with something more than a version output we will now make a cx-file to print out 'Hello World!'
 
@@ -88,7 +88,7 @@ To check our Installation with something more than a version output we will now 
    package main
 
    func main () {
-        str.print("Hello World!")
+        str.print("Hello, World!")
    }
    ```
    <kbd>Ctrl</kbd> + <kbd>S</kbd> and close
