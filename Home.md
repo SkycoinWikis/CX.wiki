@@ -21,7 +21,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 
 
 * [Windows 10](./Installation-Windows10)
-* macOS
+* [macOS](./Installation-macOS)
 * Linux
 
 <a id="basics"> <img  src="../../Images/blob/master/banners/basics.png?raw=true" alt="Basics"> </a>
