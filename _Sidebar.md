@@ -6,8 +6,8 @@
 ***
 **Get Started**\
 [Windows 10](./Installation-Windows10)\
-[macOS](.Installation-macOS)\
-*nix
+[macOS](./Installation-macOS)\
+[Linux](./Installation-linux)
 ***
 **Basics**\
 [Syntax](./CX-basics-syntax)\
