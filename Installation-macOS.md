@@ -9,7 +9,7 @@ To install cx on macOS the best way is to use Homebrew.
 
 1. Make sure you have got Homebrew package manager. If you haven't visit [Homebrew's website](https://brew.sh/) for installation instructions.
 
-2. Press <kbd>Cmd</kbd> + <kbd>Space</kbd> and type in **Terminal** to start Terminal.
+2. Press <kbd>&#8984;</kbd> + <kbd>Space</kbd> and type in **Terminal** to start Terminal.
 
 3. type in the following lines:
 
@@ -40,7 +40,7 @@ To check our Installation with something more than a version output we will now 
     ```
 3. Save and close
 
-4. Press <kbd>Cmd</kbd> + <kbd>Space</kbd> and type in **Terminal** to start Terminal.
+4. Press <kbd>&#8984;</kbd> + <kbd>Space</kbd> and type in **Terminal** to start Terminal.
 
 5. Move to the direction where your hello-world.cx is and type in cx hello-world.cx or just drag and drop your file into the terminal after typing in `cx` followed by a Space
 
