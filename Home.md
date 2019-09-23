@@ -79,6 +79,13 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 <a id="open-source-projects"> <img  src="../../Images/blob/master/banners/open-source-projects.png?raw=true" alt="Open Source Projects"> </a>
 
 ### Apps
+|Name|Description|...|
+|:--|:--|:--|
+|Unknown|Twitter Clone|source: [Youtube](https://www.youtube.com/watch?v=QmRV3edG1cE&feature=youtu.be) |
+|Unknown|4chan Clone|source: [Youtube](https://www.youtube.com/watch?v=QmRV3edG1cE&feature=youtu.be) |
+|Unknown|Telegram clone|source: [Youtube](https://www.youtube.com/watch?v=QmRV3edG1cE&feature=youtu.be) |
+|Unknown|Trello clone|source: [Youtube](https://www.youtube.com/watch?v=QmRV3edG1cE&feature=youtu.be) |
+
 ### Games
 |Name|Description|...|
 |:--|:--|:--|
