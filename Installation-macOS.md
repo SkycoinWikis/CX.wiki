@@ -44,6 +44,8 @@ To check our Installation with something more than a version output we will now 
 
 5. Move to the direction where your hello-world.cx is and type in cx hello-world.cx or just drag and drop your file into the terminal after typing in `cx` followed by a Space
 
+<put in screenshot of macOS Terminal with the hello-world.cx printed>
+
 ## Next Step
 
 The next step should be to search for a tool/development environment that fits you to code as easy as possible. Have a look into [Programming Tools](./#programming-tools) to find and setup your favorite Code Editor.
