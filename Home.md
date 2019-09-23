@@ -25,7 +25,12 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 * Linux
 
 <a id="basics"> <img  src="../../Images/blob/master/banners/basics.png?raw=true" alt="Basics"> </a>
-* [CX Basics](./cx-basics)
+* CX Basics
+  + [Syntax](./CX-basics-syntax)
+  + [Runtime](./CX-basics-runtime)
+  + [Native Functions](./CX-basics-native-functions)
+  + [Running CX](./CX-basics-running-cx)
+  + [REPL](./CX-basics-repl)
 * [CX Documentation & Book](https://www.skycoin.net/cx/)
 
 <a id="native-packages"> <img  src="../../Images/blob/master/banners/native-packages.png?raw=true" alt="Native - Packages"> </a>
