@@ -17,7 +17,7 @@
 
 2. Change your **Environment Variables**
 
-    2.1 Press WIN + R and type in C:\Windows\System32\systempropertiesadvanced.exe
+    2.1 Press <kbd>WIN</kbd> + <kbd>R</kbd> and type in **C:\Windows\System32\systempropertiesadvanced.exe**
 
     2.2 Select the GOPATH variable and change it's value to:
 
