@@ -8,7 +8,7 @@
 [Windows 10](./Installation-Windows10)\
 [macOS](./Installation-macOS)\
 [Linux](./Installation-linux)\
-*other*\
+*More*\
 &nbsp;&nbsp;[GO-Installation](./Installation-go)\
 &nbsp;&nbsp;git-Installation for Windows
 ***
