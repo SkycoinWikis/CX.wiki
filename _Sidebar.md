@@ -7,7 +7,7 @@
 **Get Started**\
 [Windows 10](./Installation-Windows10)\
 [macOS](./Installation-macOS)\
-[Linux](./Installation-linux)
+[Linux](./Installation-linux)\
 *other*\
 &nbsp;&nbsp;[GO-Installation](./Installation-go)\
 &nbsp;&nbsp;git-Installation for Windows
