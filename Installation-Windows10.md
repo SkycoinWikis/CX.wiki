@@ -22,7 +22,8 @@ You have got two options to install CX on Windows.
 5. To update your CX-Installation just get the latest cx.exe and replace the old one.
     
 ## Compiling from Source
-1. Get the latest version of Go from [https://golang.org/dl/](https://golang.org/dl/) and install it.
+
+1. Make sure you have got Go installed. If not follow [this installation instruction](../../CX/wiki/Installation-go).
 
 2. After the installation change the Environment Variables like described in the next steps:
 
