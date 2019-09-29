@@ -23,50 +23,47 @@ You have got two options to install CX on Windows.
     
 ## Compiling from Source
 
-1. Make sure you have got Go installed. If not follow [this installation instruction](../../CX/wiki/Installation-go).
+1. First make sure you have got **GO** installed and set up your **Environment Variables**. If not follow [this](../../CX/wiki/Installation-go) instruction.
 
-2. After the installation change the Environment Variables like described in the next steps:
+2. We also need **git** to copy github repos. You can download it from https://git-scm.com/downloads.
 
-   2.1 Press <kbd>WIN</kbd> + <kbd>R</kbd> and type in **C:\Windows\System32\systempropertiesadvanced.exe**
+3. After the installation make a new Environment Variable like described in the next steps:
 
-   2.2 Select the **GOPATH** variable and change it's value to:
-       
-       %USERPROFILE%\go
+   3.1 Press <kbd>WIN</kbd> + <kbd>R</kbd> and type in **C:\Windows\System32\systempropertiesadvanced.exe**
 
-   2.3 Make a new variable called **CXPATH** with the value: 
+   3.2 Make a new variable called **CXPATH** with the value: 
        
        %USERPROFILE%\go\src\github.com\skycoin\cx
+
+   3.3 Make sure the Environment Variables from 1. are also set:
        
-
-   2.4 Make a new variable called **GOBIN** with the value: 
+       GOPATH = %USERPROFILE%\go
+       GOBIN  = %USERPROFILE%\go\bin
         
-        %USERPROFILE%\go\bin
-        
+4. Get the latest version of the github cx-repository
 
-3. Get the latest version of the github cx-repository
+   4.1 Press <kbd>WIN</kbd> + <kbd>R</kbd>, type in cmd.exe and hit <kbd>ENTER</kbd>
 
-   3.1 Press <kbd>WIN</kbd> + <kbd>R</kbd>, type in cmd.exe and hit <kbd>ENTER</kbd>
-
-   3.2 get github repo by typing in:
+   4.2 get github repo by typing in:
    ````cmd
    mkdir -p %GOPATH%\src\github.com\skycoin\
    cd %GOPATH%\src\github.com\skycoin\
    git clone https://github.com/skycoin/cx.git
    ````
 
-   3.2 To install cx type in:
+   4.2 To install cx type in:
    ```cmd
    cd %CXPATH%
    cx-setup.bat
    ```
 
-4. Check your installation by typing in:
+5. Check your installation by typing in:
    ```cmd
    cd %CXPATH%
    cx tests\main.cx ++wdir=tests ++disable-tests=issue
    ```
 
-5. To update your CX-Installation just run ```cx-setup.bat``` again
+6. To update your CX-Installation just run ```cx-setup.bat``` again
 
 ## Check Installation
 
