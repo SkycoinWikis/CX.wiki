@@ -10,7 +10,7 @@
 &nbsp;&nbsp;[macOS](./Installation-macOS)\
 &nbsp;&nbsp;[Linux](./Installation-linux)\
 *More*\
-&nbsp;&nbsp;[GO-Installation](./Installation-go)
+&nbsp;&nbsp;[Go-Installation](./Installation-go)
 ***
 **Basics**\
 [Syntax](./CX-basics-syntax)\
