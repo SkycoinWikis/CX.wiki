@@ -5,9 +5,10 @@
 [**Changelog**](https://github.com/skycoin/cx/blob/master/CHANGELOG.md)
 ***
 **Get Started**\
-[Windows 10](./Installation-Windows10)\
-[macOS](./Installation-macOS)\
-[Linux](./Installation-linux)\
+*CX*\
+&nbsp;&nbsp;[Windows 10](./Installation-Windows10)\
+&nbsp;&nbsp;[macOS](./Installation-macOS)\
+&nbsp;&nbsp;[Linux](./Installation-linux)\
 *More*\
 &nbsp;&nbsp;[GO-Installation](./Installation-go)\
 &nbsp;&nbsp;git-Installation for Windows
