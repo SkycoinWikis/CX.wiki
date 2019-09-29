@@ -11,7 +11,6 @@
 &nbsp;&nbsp;[Linux](./Installation-linux)\
 *More*\
 &nbsp;&nbsp;[GO-Installation](./Installation-go)\
-&nbsp;&nbsp;git-Installation for Windows
 ***
 **Basics**\
 [Syntax](./CX-basics-syntax)\
