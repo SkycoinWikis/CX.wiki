@@ -32,7 +32,8 @@ Download Go from https://golang.org/dl/ and install it.
     ```
 
 ## macOS
-> Source: https://raw.githubusercontent.com/skycoin/skycoin/develop/INSTALLATION.md\
+> Source: https://raw.githubusercontent.com/skycoin/skycoin/develop/INSTALLATION.md
+
 > Source: https://skywug.net/forum/Thread-How-to-set-up-Skywire-on-a-Mac
 
 ### Installation
