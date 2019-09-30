@@ -7,11 +7,15 @@ To install cx on macOS the best way is to use Homebrew.
 
 ## Homebrew-Install
 
-1. Make sure you have got Homebrew package manager. If you haven't visit [Homebrew's website](https://brew.sh/) for installation instructions.
+1. Make sure you have got **Homebrew**. If you haven't, you can download and install it by pressing <kbd>&#8984;</kbd> + <kbd>Space</kbd> and typing in `Terminal` to start Terminal, then typing in the following command:
+
+```bash
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)”
+```
 
 2. Press <kbd>&#8984;</kbd> + <kbd>Space</kbd> and type in `Terminal` to start Terminal.
 
-3. Type in the following lines:
+3. Type in the following lines to install **CX**:
 
 ```bash
 brew tap skycoin/homebrew-skycoin
