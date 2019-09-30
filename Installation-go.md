@@ -13,19 +13,19 @@
 
 > Source: https://skywug.net/forum/Thread-Skywire-node-on-Windows
 
-1. Download Go from https://golang.org/dl/ and install it.
+### Installation
+Download Go from https://golang.org/dl/ and install it.
 
-2. Change your **Environment Variables**
+### Setup Environment Variables
+1. Press <kbd>WIN</kbd> + <kbd>R</kbd> and type in **C:\Windows\System32\systempropertiesadvanced.exe**
 
-    2.1 Press <kbd>WIN</kbd> + <kbd>R</kbd> and type in **C:\Windows\System32\systempropertiesadvanced.exe**
-
-    2.2 Select the GOPATH variable and change it's value to:
+2. Select the GOPATH variable and change it's value to:
 
     ```
     %USERPROFILE%\go
     ```
 
-    2.3 Make a new variable called GOBIN with the value:
+3. Make a new variable called GOBIN with the value:
 
     ```
     %USERPROFILE%\go\bin
@@ -34,24 +34,46 @@
 ## macOS
 > Source: https://raw.githubusercontent.com/skycoin/skycoin/develop/INSTALLATION.md
 
-First you need to have `homebrew` installed, if you don't have it yet.
+### Installation
+1. First you need to have `homebrew` installed, if you don't have it yet.\
+    Press <kbd>&#8984;</kbd> + <kbd>Space</kbd> and type in `Terminal` to start Terminal.\
+    Type in the following command:
 
-```sh
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
+    ```sh
+    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    ```
 
-Then, let's install go's latest version.
+2. Then, let's install the latest version of **go**.
 
-```sh
-brew install go
-```
+    ```sh
+    brew install go
+    ```
 
-Lastly, let's install Mercurial and Bazaar
+3. Lastly, let's install **Mercurial** and **Bazaar**
 
-```sh
-brew install mercurial bzr
-```
+    ```sh
+    brew install mercurial bzr
+    ```
 
+### Setup Environment Variables
+
+1. Press <kbd>&#8984;</kbd> + <kbd>Space</kbd> and type in `Terminal` to start Terminal.\
+    Type in the following command:
+    ```sh
+    sudo nano ~/.bash_profile #(enter your password and then press enter)
+    ```
+2. Now you should see a black screen in your terminal. Enter the following text:
+    ```sh
+    export GOPATH=$HOME/go
+    export GOBIN=$HOME/go/bin
+    ```
+3. Press <kbd>&#8984;</kbd> + <kbd>X</kbd> and then <kbd>Y</kbd> and then <kbd>Enter</kbd>
+
+4.  Press <kbd>&#8984;</kbd> + <kbd>Space</kbd> and type in `Terminal` to start Terminal.\
+    Type in the following command:
+    ```sh
+    source ~/.bash_profile
+    ```
 ## Linux
 
 > Source: https://raw.githubusercontent.com/skycoin/skycoin/develop/INSTALLATION.md
