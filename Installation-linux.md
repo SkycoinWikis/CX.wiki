@@ -8,7 +8,7 @@ You have got two options to install CX on Linux.
 
 ## Binary Releases
 
-1. Download the latest version of cx from https://github.com/skycoin/cx/releases
+1. Download the latest version of cx from https://github.com/SkycoinProject/cx/releases
 
 2. Unzip into the destination folder you want to have your CX-files.
 
@@ -21,7 +21,7 @@ You have got two options to install CX on Linux.
 2. Download CX's respository with:
 
 ```bash
-go get github.com/skycoin/cx/cx/...
+go get github.com/SkycoinProject/cx/cx/...
 ```
 
 3. Navigate to CX's repository and run:
