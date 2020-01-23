@@ -31,7 +31,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
   + [Native Functions](./CX-basics-native-functions)
   + [Running CX](./CX-basics-running-cx)
   + [REPL](./CX-basics-repl)
-* [CX Documentation & Book](https://www.skycoin.net/cx/)
+* [CX Documentation & Book](https://www.skycoin.com/cx/)
 
 <a id="native-packages"> <img  src="../../Images/blob/master/banners/native-packages.png?raw=true" alt="Native - Packages"> </a>
 
@@ -47,7 +47,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 
 |Library|Purpose|Website|Telegram|Github|More|
 |:--|:--|:--:|:--:|:--:|:--:|
-|[CXFX](../../CXFX/wiki)|3D Graphics/Gaming Engine|| [Telegram](https://t.me/SkyCXFX)|[Github](https://github.com/skycoin/cxfx)|[Twitter](https://twitter.com/skycoincxfx)
+|[CXFX](../../CXFX/wiki)|3D Graphics/Gaming Engine|| [Telegram](https://t.me/SkyCXFX)|[Github](https://github.com/SkycoinProject/cxfx)|[Twitter](https://twitter.com/skycoincxfx)
 |[CXSL](../../CXSL/wiki)|General Utilities||[Telegram](https://t.me/CXLibraries)|[Github](https://github.com/ReewassSquared/CXSL)|
 |SkyML|Math & Machine Learning||[Telegram](https://t.me/CXLibraries)||
 |[CXChains](../../CXChains/wiki)|Blockchain Apps|
@@ -96,19 +96,17 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 |:--|:--|:--|
 |[Slot-Machine](https://github.com/galah4d/casino-cx)|
 |[CrappyBall](https://github.com/atang152/crappyBall-cx)|Flappy-Bird Clone|
-|[Pac Man CX](https://github.com/skycoin/cx-games/tree/master/Pac-Man-CX-by-Galah4d)|Pacman 2D Clone|
+|[Pac Man CX](https://github.com/SkycoinProject/cx-games/tree/master/Pac-Man-CX-by-Galah4d)|Pacman 2D Clone|
 |[Pacman 3D](https://github.com/galah4d/pacman-3d)|Pacman 3D Clone
-|[Snake by Lunier](https://github.com/skycoin/cx-games/tree/master/Snake-by-Lunier)|Snake Clone|
-|[SynthCat Brick Breaker](https://github.com/skycoin/cx-games/tree/master/SynthCat-Brick-Breaker-by-RedCurse)
-|[Whacky Stack](https://github.com/skycoin/cx-games/tree/master/Whacky-Stack)|Tetris Clone|
-|[Ridge Blaster](https://github.com/skycoin/cx-games/tree/master/ridge-blaster)|Dig-N-Rig Clone|
+|[Snake by Lunier](https://github.com/SkycoinProject/cx-games/tree/master/Snake-by-Lunier)|Snake Clone|
+|[SynthCat Brick Breaker](https://github.com/SkycoinProject/cx-games/tree/master/SynthCat-Brick-Breaker-by-RedCurse)
+|[Whacky Stack](https://github.com/SkycoinProject/cx-games/tree/master/Whacky-Stack)|Tetris Clone|
+|[Ridge Blaster](https://github.com/SkycoinProject/cx-games/tree/master/ridge-blaster)|Dig-N-Rig Clone|
 |[Space Invaders](https://github.com/taekwondouglas/space-invaders)|Space Invaders Clone|using CX-Chains|
 |[CX Asteroids](https://github.com/0pcom/cx-asteroids)|Asteroids Clone|Documentation in wiki|
-|[Skylight](https://github.com/asahi3g/skylight)|Goldeneye Clone|uses CXFX|
+|[Skylight](https://github.com/SkycoinProject/cxfx/tree/master/games/skylight)|Goldeneye Clone|uses CXFX|
 
 ### Others
-* [Interface Template](https://github.com/4rchim3d3s/cx-template)
-
 
 <a id="social-networks"> <img  src="../../Images/blob/master/banners/social-networks.png?raw=true" alt="Social Networks"> </a>
 
