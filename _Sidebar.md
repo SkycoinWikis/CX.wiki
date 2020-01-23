@@ -2,7 +2,7 @@
 ***
 
 [**Roadmap**](./Roadmap)\
-[**Changelog**](https://github.com/skycoin/cx/blob/master/CHANGELOG.md)
+[**Changelog**](https://github.com/SkycoinProject/cx/blob/master/CHANGELOG.md)
 ***
 **Get Started**\
 *CX*\
