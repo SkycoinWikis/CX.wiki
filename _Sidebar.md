@@ -3,6 +3,8 @@
 
 [**Roadmap**](./Roadmap)\
 [**Changelog**](https://github.com/SkycoinProject/cx/blob/master/CHANGELOG.md)
+
+[**Github-Repository**](https://github.com/SkycoinProject/cx)
 ***
 **Get Started**\
 *CX*\
