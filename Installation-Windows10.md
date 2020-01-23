@@ -7,7 +7,7 @@ You have got two options to install CX on Windows.
 2. [Compiling from Source](#compiling-from-source) - better to customize your cx-options, also necessary for CX-Chains
 
 ## Binary Releases
-1. Download the latest version of cx.exe from [https://github.com/SkycoinProject/cx/releases](https://github.com/skycoin/cx/releases)
+1. Download the latest version of cx.exe from [https://github.com/SkycoinProject/cx/releases](https://github.com/SkycoinProject/cx/releases)
 2. Unzip into the destination folder you want to have your CX-files.
   *For example:  D:\Programs\CX*
 3. Setup Environment Variables to get access to your cx.exe through the terminal:
