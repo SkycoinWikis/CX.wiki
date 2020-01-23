@@ -57,7 +57,7 @@ If you have further questions, you are always welcomed on [Telegram](https://t.m
 
 |Products|Purpose|Website|Telegram|Github|More|
 |:--|:--|:--:|:--:|:--:|:--:|
-|[CXO](../../CXO/wiki)|Immutable Objects System|<a href="https://www.skycoin.com/cxo/"> <img src="https://cdn.freebiesupply.com/logos/thumbs/1x/skycoin-logo.png" width="50"></a>|<a href="https://t.me/SkycoinCXO"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/512px-Telegram_2019_Logo.svg.png" width="30"></a>|<a href="http://github.com/Skycoin/CXO"> <img src="https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fimage.flaticon.com%2Ficons%2Fpng%2F512%2F25%2F25231.png&f=1" width="30"></a>|
+|[CXO](../../CXO/wiki)|Immutable Objects System|<a href="https://www.skycoin.com/cxo/"> <img src="https://cdn.freebiesupply.com/logos/thumbs/1x/skycoin-logo.png" width="50"></a>|<a href="https://t.me/SkycoinCXO"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/512px-Telegram_2019_Logo.svg.png" width="30"></a>|<a href="http://github.com/SkycoinProject/cxo"> <img src="https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fimage.flaticon.com%2Ficons%2Fpng%2F512%2F25%2F25231.png&f=1" width="30"></a>|
 |[dmsg](../../dmsg/wiki)|Distributed messaging system|
 
 
