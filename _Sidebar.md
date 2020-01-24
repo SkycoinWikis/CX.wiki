@@ -39,7 +39,7 @@ PumpCX
 ***
 **CX Compatible Products**\
 [CXO](../../CXO/wiki)\
-**CXO 2.0**\
+CXO 2.0\
 [dmsg](../../dmsg/wiki)
 ***
 [**CX Tracker**](https://cx-tracker.skycoin.com)
