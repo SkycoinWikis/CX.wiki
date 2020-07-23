@@ -61,7 +61,7 @@ GoLand\
 ***
 [**Social Networks**](./#social-networks)
 ***
-![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/SkycoinWikis/CX/wiki)]
+![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/SkycoinWikis/CX/wiki)
 
 [build-status-branch-develop]: https://travis-ci.com/SkycoinProject/cx.svg?branch=develop
 [build-status-url-develop]: https://travis-ci.com/SkycoinProject/cx
